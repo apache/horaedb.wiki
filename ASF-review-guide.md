@@ -25,7 +25,13 @@ gpg:          There is no indication that the signature belongs to the owner.
 Primary key fingerprint: 6F73 4AE4 297C 7F62 B605  4F91 D302 6E5C 08A0 BAB4
 ```
 
-As you can see, both checksums and signatures are OK. If you see other output, then something maybe wrong.
+As you can see, there is a warning in gpg, you can check the fingerprint here https://keys.openpgp.org/
+<img width="1051" alt="image" src="https://github.com/apache/horaedb/assets/3848910/b1b77b9a-4e87-49e9-91b3-7dc22d453bbe">
+
+
+If the fingerprint on the page match what we see in console, then we can ensure the signatures is signed by right owner.
+
+If you see other output, then something maybe wrong.
 
 > Note: In order to gpg to work, you need to import keys from https://downloads.apache.org/incubator/horaedb/KEYS
 ```
