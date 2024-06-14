@@ -27,6 +27,11 @@ Primary key fingerprint: 6F73 4AE4 297C 7F62 B605  4F91 D302 6E5C 08A0 BAB4
 
 As you can see, both checksums and signatures are OK. If you see other output, then something maybe wrong.
 
+> Note: In order to gpg to work, you need to import keys from https://downloads.apache.org/incubator/horaedb/KEYS
+```
+wget https://downloads.apache.org/incubator/horaedb/KEYS
+gpg --import KEYS
+```
 
 ##  No unexpected binary files
 
