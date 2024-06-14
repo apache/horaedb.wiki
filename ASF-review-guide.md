@@ -1,2 +1,47 @@
 When we make ASF-compliant release, there are [some constraints](https://incubator.apache.org/guides/releasemanagement.html) to follow, this guide will list methods to verify if it's valid.
 
+## Checksums and signatures
+
+There are mainly 3 files in each release, for example
+``` bash
+apache-horaedb-incubating-rust-client-v2.0.0-src.tar.gz
+apache-horaedb-incubating-rust-client-v2.0.0-src.tar.gz.asc
+apache-horaedb-incubating-rust-client-v2.0.0-src.tar.gz.sha512
+```
+
+After download all files, using following commands to check if they are valid.
+
+``` bash
+$ sha512sum -c apache-horaedb-incubating-rust-client-v2.0.0-src.tar.gz.sha512 
+apache-horaedb-incubating-rust-client-v2.0.0-src.tar.gz: OK
+
+$ gpg --verify apache-horaedb-incubating-rust-client-v2.0.0-src.tar.gz.asc 
+gpg: Signature made Wed 12 Jun 2024 11:05:04 AM CST using RSA key ID 08A0BAB4
+gpg: Good signature from "jiacai2050@apache.org"
+gpg:                 aka "Jiacai Liu <hello@liujiacai.net>"
+gpg:                 aka "Jiacai Liu <dev@liujiacai.net>"
+gpg: WARNING: This key is not certified with a trusted signature!
+gpg:          There is no indication that the signature belongs to the owner.
+Primary key fingerprint: 6F73 4AE4 297C 7F62 B605  4F91 D302 6E5C 08A0 BAB4
+```
+
+As you can see, both checksums and signatures are OK. If you see other output, then something maybe wrong.
+
+
+##  No unexpected binary files
+
+``` bash
+fd -t file --exclude target --exec file {} \; | grep -v ASCII | grep -v UTF-8
+```
+
+This will output files which are not ASCII and UTF-8.
+
+> Note: [fd](https://github.com/sharkdp/fd?tab=readme-ov-file#installation) is required for this check
+
+## All source files have ASF headers
+
+``` bash
+hawkeye check
+```
+
+> Note: [hawkeye](https://github.com/korandoru/hawkeye?tab=readme-ov-file#cargo-install) is required for this check
