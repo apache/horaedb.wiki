@@ -11,6 +11,12 @@ apache-horaedb-incubating-rust-client-v2.0.0-src.tar.gz.sha512
 
 After download all files, using following commands to check if they are valid.
 
+> Note: In order to gpg to work, you need to import keys from https://downloads.apache.org/incubator/horaedb/KEYS
+```
+wget https://downloads.apache.org/incubator/horaedb/KEYS
+gpg --import KEYS
+```
+
 ``` bash
 $ sha512sum -c apache-horaedb-incubating-rust-client-v2.0.0-src.tar.gz.sha512 
 apache-horaedb-incubating-rust-client-v2.0.0-src.tar.gz: OK
@@ -29,15 +35,10 @@ As you can see, there is a warning in gpg, you can check the fingerprint here ht
 <img width="1051" alt="image" src="https://github.com/apache/horaedb/assets/3848910/b1b77b9a-4e87-49e9-91b3-7dc22d453bbe">
 
 
-If the fingerprint on the page match what we see in console, then we can ensure the signatures is signed by right owner.
+If the fingerprint on the page match what we see in terminal, then we can ensure the signatures is signed by right owner.
 
 If you see other output, then something maybe wrong.
 
-> Note: In order to gpg to work, you need to import keys from https://downloads.apache.org/incubator/horaedb/KEYS
-```
-wget https://downloads.apache.org/incubator/horaedb/KEYS
-gpg --import KEYS
-```
 
 ##  No unexpected binary files
 
