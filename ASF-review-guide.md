@@ -43,7 +43,7 @@ If you see other output, then something maybe wrong.
 ##  No unexpected binary files
 
 ``` bash
-fd -t file --exclude target --exec file {} \; | grep -v ASCII | grep -v UTF-8 | grep -v 'image data'
+fd -t file --exclude target --exec file {} \; | grep -v text | grep -v 'image data'
 ```
 
 This will output files which are not ASCII and UTF-8.
