@@ -59,4 +59,4 @@ hawkeye check
 > Note: [hawkeye](https://github.com/korandoru/hawkeye?tab=readme-ov-file#cargo-install) is required for this check
 
 ## Build from source
-- https://horaedb.apache.org/docs/dev/compile_run/
+- See https://horaedb.apache.org/docs/dev/compile_run/
