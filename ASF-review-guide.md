@@ -60,3 +60,17 @@ hawkeye check
 
 ## Build from source
 - See https://horaedb.apache.org/docs/dev/compile_run/
+
+## Docker Images
+
+### horaedb-server
+In root directory of this project, execute
+```
+docker build -t apache/horaedb-server:latest .
+```
+### horaemeta-server
+
+In `horaemeta` directory of this project, execute
+```
+docker build -t apache/horaemeta-server:latest .
+```
