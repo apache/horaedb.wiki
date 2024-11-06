@@ -49,7 +49,9 @@ fd -t file --exclude target --exec file {} \; | grep -v text | grep -v 'image da
 This will output files which are not ASCII and UTF-8.
 
 > Note: [fd](https://github.com/sharkdp/fd?tab=readme-ov-file#installation) is required for this check
-> cargo install fd-find
+```
+cargo install fd-find
+```
 
 
 ## All source files have ASF headers
@@ -59,7 +61,9 @@ hawkeye check
 ```
 
 > Note: [hawkeye](https://github.com/korandoru/hawkeye?tab=readme-ov-file#cargo-install) is required for this check
-> cargo install hawkeye
+```
+cargo install hawkeye
+```
 
 ## Build from source
 - See https://horaedb.apache.org/docs/dev/compile_run/
