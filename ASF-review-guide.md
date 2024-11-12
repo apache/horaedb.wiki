@@ -75,11 +75,11 @@ See guideline here: https://incubator.apache.org/guides/distribution.html#docker
 ### horaedb-server
 In root directory of this project, execute
 ```
-docker build -t apache/horaedb-server:latest .
+docker build -t apache/horaedb-server .
 ```
 ### horaemeta-server
 
 In `horaemeta` directory of this project, execute
 ```
-docker build -t apache/horaemeta-server:latest .
+docker build -t apache/horaemeta-server .
 ```
