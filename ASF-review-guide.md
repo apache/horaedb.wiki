@@ -70,6 +70,8 @@ cargo install hawkeye
 
 ## Docker Images
 
+See guideline here: https://incubator.apache.org/guides/distribution.html#docker
+
 ### horaedb-server
 In root directory of this project, execute
 ```
