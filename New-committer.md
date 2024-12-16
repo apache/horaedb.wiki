@@ -1,0 +1,2 @@
+- https://community.apache.org/pmc/adding-committers.html
+- https://linkis.apache.org/community/how-to-vote-a-committer-pmc
